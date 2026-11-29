@@ -1,10 +1,18 @@
 # CLSC - Curl-Line-Skip Challenge Mod for ADOFAI
 A New Game+ for ADOFAI that requires four keys... and in a strict order!
 
-**CLSC** is a **New Game+ challenge mode** for *A Dance of Fire and Ice* that modifies how **charts** (or worlds/levels) are won. CLSC challenges **hand coordination and finger independence** by restricting inputs to the **`D`, `F`, `J`, and `K`** keys, and requires cycling through each key once from a list of six different orders on each beat... rewarding clean 0%-100% clears with custom **Green Lanterns and Crystals!**
+
+## Disclaimers
+
+* **Unofficial Modification:** CLSC is an unofficial third-party mod and is not affiliated with, endorsed, or warranted by 7th Beat Games. 7th Beat Games is not responsible for any issues encountered while using this mod.
+* **Updates:** Using mods and mod loaders (such as Unity Mod Manager) may cause crashes or impact the game's stability. **If *A Dance of Fire and Ice* receives an official update, please uninstall/delete Unity Mod Manager** until your mods are confirmed compatible.
+* **PC Only:** This mod is designed strictly for the PC version of ADOFAI via Unity Mod Manager and does not support mobile platforms.
+* **Log Flagging:** When active, this mod logs a `"This game is modded"` notice to `player.log` to distinguish modded sessions from vanilla gameplay.
 
 ## What Is CLSC?
-In standard ADOFAI, you can hit each tile with one finger, two fingers, 16-key raking, or whichever keys feel easiest. **CLSC** removes this freedom and enforces ordered four-key play:
+
+* **CLSC** is a **New Game+ challenge mode** for *A Dance of Fire and Ice* that modifies how **charts** (or worlds/levels) are won. CLSC challenges **hand coordination and finger independence** by restricting inputs to the **`D`, `F`, `J`, and `K`** keys, and requires cycling through each key once from a list of six different orders on each beat... rewarding clean 0%-100% clears with custom **Green Lanterns and Crystals!**
+* In standard ADOFAI, you can hit each tile with one finger, two fingers, 16-key raking, or whichever keys feel easiest. **CLSC** removes this freedom and enforces ordered four-key play:
 
 * **DFJK Layout:** During active play, every other key and mouse button is ignored (`Esc` still pauses freely, and menus are untouched).
 * **Freedom For Any Listed Pattern:** Mathematically, there are `4! = 24` permutations of 4 keys, which collapse into **6 distinct cycles.** CLSC includes all 6 natively, meaning you never need to rebind or shuffle `DFJK`, and you can strategize which pattern best fits a level:
