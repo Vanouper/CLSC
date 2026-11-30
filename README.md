@@ -52,8 +52,8 @@ CLSC originally started as an **AutoHotkey `.ahk` script** built to help me prac
 
 1. Install [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21) and attach it to *A Dance of Fire and Ice.*
 2. Download the latest `CLSC.zip` from the **[Releases](../../releases)** page.
-3. Drop `CLSC.zip` into UMM's **Mods** tab (or extract the `CLSC` folder into `ADOFAI/Mods/CLSC/`).
-4. Launch the game (if the mod menu doesn't automatically open, press `Ctrl + F10`.
+3. Open Unity Mod Manager, go to the **Mods** tab, and drag-and-drop `CLSC.zip` into the drop box (or click Install Mod and select CLSC.zip).
+5. Launch the game (if the mod menu doesn't automatically open, press `Ctrl + F10`.
 
 ## Compatibility & Fair Play
 * **No DLC Required:** Works with or without the *Neo Cosmos* DLC installed and includes no extra game assets.
