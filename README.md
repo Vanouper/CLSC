@@ -29,6 +29,7 @@ A New Game+ for ADOFAI using 4 Keys & Strict Key Order!
 Beating any Official World, Bonus Island, or Workshop level from **0% to 100%** with CLSC enabled (and Practice Mode disabled) awards a **Green Lantern** (or **Green Crystal** on bonus islands):
 * Shows across **Official World Portals,** **Bonus Island Crystals,** **Results Endscreens,** **Pause Menu Chains,** and the **Workshop Level Browser.**
 * Instead of making a fourth lantern, CLSC **recolors** the Blue Lantern with a **green tint.**
+* If in a Speed Trial, the speed must be ≥ x1.0 to get the CLSC Lantern/Crystal (even if the speed trial goal for that level is < x1.0)
 <img src="GreenLantern.png" alt="Green Lantern" width=400>
 
 ### Mod Menu (`Ctrl + F10`) & Quick Keys
