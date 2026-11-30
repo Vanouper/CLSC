@@ -1,4 +1,4 @@
-# <img src="CLSC.png" alt="Preview">
+# <img src="CLSC.png" alt="Banner">
 A New Game+ for ADOFAI using 4 Keys & Strict Key Order!
 
 
@@ -10,7 +10,6 @@ A New Game+ for ADOFAI using 4 Keys & Strict Key Order!
 * **Log Flagging:** When active, this mod logs a `"This game is modded"` notice
 
 ## What Is CLSC?
-
 * **CLSC** is a **New Game+ challenge mode** for *A Dance of Fire and Ice* that modifies how **charts** (or worlds/levels) are won. CLSC challenges **hand coordination and finger independence** by restricting inputs to the **`D`, `F`, `J`, and `K`** keys, and requires cycling through each key once from a list of six different orders on each beat... rewarding CLSC clears with custom **Green Lanterns and Crystals.**
 * Standard ADOFAI does not care about which keys are used to press tiles; **CLSC** does, alongside enforcing a strict, cyclic order too:
 
@@ -23,12 +22,15 @@ A New Game+ for ADOFAI using 4 Keys & Strict Key Order!
 5. **Skip:** `D → J → F → K`
 6. **Anti-Skip:** `D → K → F → J`
 * When CLSC is active (outside of the CLSC Practice Mode), checkpoints are disabled, and a single out-of-order key press makes the planets go boom, with custom death feedback telling you which key was expected vs. pressed.
+<img src="FailedCLSC.png" alt="Failed CLSC" width=400>
 
 ## Settings + Green Lanterns
 ### Green Lanterns & Crystals (New Game+ Progression)
 Beating any Official World, Bonus Island, or Workshop level from **0% to 100%** with CLSC enabled (and Practice Mode disabled) awards a **Green Lantern** (or **Green Crystal** on bonus islands):
 * Shows across **Official World Portals,** **Bonus Island Crystals,** **Results Endscreens,** **Pause Menu Chains,** and the **Workshop Level Browser.**
 * Instead of making a fourth lantern, CLSC **recolors** the Blue Lantern with a **green tint.**
+<img src="GreenLantern.png" alt="Green Lantern" width=400>
+
 ### Mod Menu (`Ctrl + F10`) & Quick Keys
 *(Note: All gameplay settings and quick keys are **locked once you enter a level** to prevent mid-run switching. Exit the level to change settings.)*
 * **`F7`** - Toggle **CLSC Enabled** ON/OFF
