@@ -48,7 +48,7 @@ CLSC originally started as an **AutoHotkey `.ahk` script** built to help me prac
 * **You want to train 4-key rolling** and evolve from using two keys.
 * **You love collectibles** and love being able to earn more in the main game.
 
-## Installation (when I release it)
+## Installation
 
 1. Install [Unity Mod Manager (UMM)](https://www.nexusmods.com/site/mods/21) and attach it to *A Dance of Fire and Ice.*
 2. Download the latest `CLSC.zip` from the **[Releases](../../releases)** page.
